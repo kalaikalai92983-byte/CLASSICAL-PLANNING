@@ -1,6 +1,6 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-## NAME : SUBIKSHA K
-## REGISTER NUMBER: 212224040332
+## NAME :  KALAIMARAN I
+## REGISTER NUMBER: 212225230120
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
